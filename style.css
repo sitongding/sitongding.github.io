@@ -1,0 +1,113 @@
+/* Sitong Ding, personal site. Taken unchanged from the chosen mock-up (A6); additions are at the end. */
+@font-face { font-family: "Libertine"; src: url("fonts/libertine-regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Libertine"; src: url("fonts/libertine-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Libertine"; src: url("fonts/libertine-bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Libertine"; src: url("fonts/libertine-bolditalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Source Sans"; src: url("fonts/sourcesans-regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Source Sans"; src: url("fonts/sourcesans-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Source Sans"; src: url("fonts/sourcesans-semibold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Source Sans"; src: url("fonts/sourcesans-bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+
+:root { --ink: #1b1b1b; --soft: #5c5f66; --rule: #2a2a2a; --hair: #d9d9d6; --accent: #1d3f72; --bg: #ffffff; --band: transparent;
+        --serif: "Libertine", Georgia, "Times New Roman", serif; --body: var(--serif); --head: var(--serif); }
+* { box-sizing: border-box; }
+html { font-size: 19px; scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--body); color: var(--ink); background: var(--bg); line-height: 1.5; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+h1, h2, h3, p { margin: 0; }
+.wrap { max-width: 43rem; margin: 0 auto; padding: 0 1.4rem; }
+.top { position: sticky; top: 0; background: var(--bg); border-bottom: 1px solid var(--hair); z-index: 5; }
+.top .wrap { display: flex; justify-content: space-between; align-items: baseline; padding-top: 0.75rem; padding-bottom: 0.7rem; }
+.brand { font-weight: 700; color: var(--ink); font-family: var(--head); }
+nav { display: flex; flex-wrap: wrap; justify-content: flex-end; }
+nav a { margin-left: 1.5rem; color: var(--ink); }
+.band { background: var(--band); }
+.intro { display: grid; grid-template-columns: 11.2rem 1fr; gap: 2rem; align-items: start; padding-top: 2.6rem; padding-bottom: 0.2rem; }
+.intro img { width: 100%; height: auto; display: block; border-radius: 2px; }
+h1 { font-family: var(--head); font-size: 1.9rem; line-height: 1.15; font-weight: 700; }
+.kicker { display: none; }
+.role { color: var(--soft); margin-top: 0.4rem; }
+.role strong { color: var(--ink); font-weight: 700; }
+.bio { margin-top: 1.0rem; }
+.contact { margin-top: 1.0rem; display: flex; flex-wrap: wrap; row-gap: 0.2rem; align-items: baseline; }
+.sep { color: var(--hair); margin: 0 0.45rem; }
+h2 { font-family: var(--head); font-size: 1.05rem; font-weight: 700; padding-bottom: 0.25rem; border-bottom: 1px solid var(--rule); margin: 2.6rem 0 1.0rem; scroll-margin-top: 4.5rem; }
+h3 { font-size: 1rem; font-weight: 400; font-style: italic; color: var(--soft); margin: 1.4rem 0 0.6rem; }
+.paper { margin: 0 0 1.15rem; }
+.paper .title { font-weight: 700; font-family: var(--head); }
+.paper .meta, .paper .links { color: var(--soft); }
+.paper .status { font-style: italic; }
+.paper details { margin-top: 0.3rem; }
+.paper summary { cursor: pointer; color: var(--accent); list-style: none; display: inline-block; }
+.paper summary::-webkit-details-marker { display: none; }
+.paper summary::before { content: "\25B8\00a0"; font-size: 0.8em; }
+.paper details[open] summary::before { content: "\25BE\00a0"; }
+.paper details p { margin: 0.4rem 0 0; padding-left: 1rem; border-left: 2px solid var(--hair); font-size: 0.95rem; text-align: justify; hyphens: auto; }
+.rows { display: grid; grid-template-columns: 6.2rem 1fr; row-gap: 0.75rem; }
+.rows .k { color: var(--soft); }
+.disc { margin: 0 0 0.9rem; }
+.disc .what { font-weight: 700; font-family: var(--head); }
+.disc .where { color: var(--soft); }
+.note { font-size: 0.8rem; color: #9a6a00; font-weight: 400; }
+footer { margin: 3.2rem 0 2.2rem; padding-top: 0.8rem; border-top: 1px solid var(--hair); color: var(--soft); font-size: 0.85rem; }
+@media (max-width: 680px) { .intro { grid-template-columns: 1fr; } .intro img { max-width: 12rem; } nav a { margin-left: 0.9rem; } }
+
+/* ---- 6: A1's serif for the reading text, A3's structure, sans only for small details ---- */
+html.t-blend { font-size: 19px; --accent: #17377a; --navy: #10275c; --band: #eef0f4; --hair: #d5d9e0; --rule: #d5d9e0; --soft: #4a4f5a; --sans: "Source Sans", -apple-system, "Helvetica Neue", Arial, sans-serif; }
+.t-blend .top { background: var(--navy); border-bottom: 0; }
+.t-blend .top .wrap { padding-top: 0.85rem; padding-bottom: 0.8rem; }
+.t-blend .brand { color: #fff; font-size: 1.1rem; }
+.t-blend nav a { color: #fff; font-family: var(--sans); font-size: 0.66rem; font-weight: 600; letter-spacing: 0.13em; text-transform: uppercase; }
+.t-blend .intro { padding-bottom: 2.4rem; }
+.t-blend h1 { color: var(--navy); font-size: 2.2rem; }
+.t-blend .contact { font-family: var(--sans); font-size: 0.86rem; }
+.t-blend .contact a.cv { background: var(--navy); color: #fff; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; padding: 0.3rem 0.75rem; border-radius: 2px; }
+.t-blend h2 { font-size: 1.5rem; color: var(--navy); margin-top: 2.4rem; padding-bottom: 0.45rem; }
+.t-blend h3 { font-family: var(--sans); font-style: normal; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase; color: var(--navy); margin-top: 1.6rem; }
+.t-blend .paper { margin-bottom: 1.3rem; }
+.t-blend .paper .title, .t-blend .disc .what { font-size: 1.12rem; }
+.t-blend .paper .meta, .t-blend .paper .links, .t-blend .paper summary, .t-blend .disc .where, .t-blend .rows, .t-blend footer { font-family: var(--sans); font-size: 0.86rem; }
+
+
+/* ---- additions for the real site (none of these changes the desktop page) ---- */
+.paper .title { color: var(--accent); }                 /* a title without a link keeps the link colour */
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.t-blend .top a:focus-visible { outline-color: #fff; }
+@media (max-width: 680px) {
+  html.t-blend { font-size: 18px; }
+  .top { position: static; }
+  .top .wrap { flex-wrap: wrap; row-gap: 0.2rem; }
+  nav { justify-content: flex-start; }
+  nav a { margin-left: 0; margin-right: 1.3rem; }
+  .t-blend .intro { grid-template-columns: 1fr; gap: 1.2rem; padding-top: 1.6rem; padding-bottom: 1.6rem; }
+  .t-blend .intro img { max-width: 9.5rem; }
+  .t-blend h1 { font-size: 2rem; }
+  .contact { flex-direction: column; align-items: flex-start; row-gap: 0.45rem; }
+  .contact .sep { display: none; }
+  .paper .links { display: flex; flex-wrap: wrap; }
+  .paper .links a { white-space: nowrap; }
+  .t-blend .rows { grid-template-columns: 1fr; row-gap: 0.1rem; }
+  .rows > div:nth-child(even) { margin-bottom: 0.8rem; }
+  h2 { scroll-margin-top: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print { .top { position: static; background: none !important; } .t-blend .brand { color: var(--navy); } nav { display: none; } .band { background: none; } }
+
+/* ---- News: one line per item, newest first, at most five ---- */
+.news { display: grid; grid-template-columns: 6.2rem 1fr; row-gap: 0.32rem; align-items: baseline; font-family: var(--sans); font-size: 0.86rem; }
+.news .when { color: var(--soft); white-space: nowrap; }
+.t-blend h3.newslabel { margin: 2.3rem 0 0.7rem; scroll-margin-top: 4.5rem; }   /* News sits under a small label, not a section heading */
+@media (max-width: 680px) { .news { grid-template-columns: 4.6rem 1fr; } }
+
+/* ---- changes asked for after A6 was chosen ---- */
+.t-blend .paper .title, .t-blend .disc .what { font-size: calc(20rem / 19); }   /* titles at 20px (were 1.12rem = 21.3px) */
+.t-blend h3 { font-size: calc(14rem / 19); }   /* small labels at 14px (were 0.66rem = 12.5px) */
+.t-blend .band { background: none; }   /* pale band removed */
+.t-blend .intro { padding-bottom: 0.9rem; }   /* gap above News closed up (was 2.4rem) */
+
+/* ---- CV and Faculty profile as boxes at the end of the contact line: CV filled, the other outlined ---- */
+.t-blend .contact .buttons { display: inline-flex; gap: 0.35rem; margin-left: 0.8rem; }
+.t-blend .contact .buttons a { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; line-height: 1.5; padding: 0.3rem 0.75rem; border: 1px solid var(--navy); border-radius: 2px; color: var(--navy); }
+.t-blend .contact .buttons a.cv, .t-blend .contact .buttons a:hover { background: var(--navy); color: #fff; text-decoration: none; }
+@media (max-width: 680px) { .t-blend .contact .buttons { margin-left: 0; } }
