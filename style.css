@@ -119,3 +119,7 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 .rows .det { color: var(--soft); }
 .rows .course + .course { margin-top: 0.6rem; }
 .rows .nb { white-space: nowrap; }
+
+/* ---- 25 Dec 2026: a working paper's title is underlined and opens the paper (class wp on the entry); there is no separate "Paper" link. Other titles stay plain text ---- */
+.paper.wp .title a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
+.paper.wp .title a:hover { text-decoration-thickness: 2px; }
