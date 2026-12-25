@@ -114,3 +114,8 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 
 /* ---- 24 Dec 2026: titles are no longer links (the "Paper" and "slides" links stay); a discussion title keeps the link colour, as a paper title does ---- */
 .disc .what { color: var(--accent); }
+
+/* ---- 25 Dec 2026: Teaching, each course as a two-line entry: the course, then a grey line with the role, the years and the evaluations link (years and link stay together) ---- */
+.rows .det { color: var(--soft); }
+.rows .course + .course { margin-top: 0.6rem; }
+.rows .nb { white-space: nowrap; }
